@@ -1,0 +1,8 @@
+Store2Door planning.
+
+We need to improve the customer order form.
+Create a basic delivery dashboard.
+Send the draft budget to the funding contact on Friday.
+Test the payment process before launch.
+There is no owner yet for the dashboard.
+The budget and payment testing are the most important items.

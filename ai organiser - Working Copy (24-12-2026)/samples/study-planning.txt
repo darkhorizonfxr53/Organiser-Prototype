@@ -1,0 +1,5 @@
+Database test next week. I need to revise normalisation and SQL joins.
+Finish the Power BI exercise on Wednesday.
+Ask the lecturer about the missing mark.
+Read chapters 5 and 6 tonight.
+The SQL joins are probably the weakest area, so make that a high priority.
